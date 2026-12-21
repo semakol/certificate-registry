@@ -1,0 +1,21 @@
+{
+  "name": "certificate-registry",
+  "private": true,
+  "packageManager": "yarn@4.18.1",
+  "workspaces": [
+    "packages/hardhat",
+    "packages/nextjs"
+  ],
+  "scripts": {
+    "chain": "yarn workspace @se-2/hardhat chain",
+    "compile": "yarn workspace @se-2/hardhat compile",
+    "deploy": "yarn workspace @se-2/hardhat deploy",
+    "demo": "yarn workspace @se-2/hardhat demo",
+    "start": "yarn workspace @se-2/nextjs dev",
+    "build": "yarn workspace @se-2/nextjs build",
+    "test": "yarn workspace @se-2/hardhat test",
+    "test:client": "yarn compile && yarn workspace @se-2/hardhat client",
+    "lint": "yarn workspace @se-2/nextjs lint",
+    "check": "yarn lint && yarn test && yarn test:client"
+  }
+}
